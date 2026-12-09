@@ -47,10 +47,6 @@ Tests are offline. `tests/conftest.py` pins an invented config for every test, s
 a real settings file or touches the network; keep it that way. New behavior needs a test, and
 every attack case against the cleaner stays pinned in `tests/test_clean.py` and `tests/test_safety.py`.
 
-## Shipping
-
-No required CI check here, so Shahrum merges: open the PR, have the `reviewer` agent review it, post the verdict on the PR, and give him the link.
-
 ## Hard rules
 
 These exist because hosted pages are public and the job runs inside a home network. Don't loosen them
