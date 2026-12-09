@@ -1,0 +1,4 @@
+# Only Shahrum merges changes to agent instructions, CI, and deploy scripts; sessions merge everything else.
+/CLAUDE.md @ShahrumAmiri
+/.claude/ @ShahrumAmiri
+/.github/ @ShahrumAmiri
