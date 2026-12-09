@@ -2,8 +2,8 @@
 
 Guide for contributors and coding agents working on InboxInk. User-facing docs are in
 [README.md](README.md); how to contribute is in [CONTRIBUTING.md](CONTRIBUTING.md); the reasons
-behind big decisions are in [docs/adr/](docs/adr/README.md). Read the ADR index before planning a
-change, and add a record for any significant decision in the same PR.
+behind big decisions are in [docs/adr/](docs/adr/README.md). Before planning, search `docs/adr/*.md` for what you touch; cite
+what you rely on. A costly-to-reverse decision gets its record in the same PR; smaller calls' why goes in the PR body.
 
 ## What this is
 
